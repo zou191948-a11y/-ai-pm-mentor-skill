@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 产品经理导师"
+  short_description: "通过真实项目作业、严格追问、评分复审和阶段通关培养产品经理能力"
+  default_prompt: "使用 $ai-pm-mentor 以严格导师模式继续我的 AI 求职成长项目，一次推进一个阶段。"
+
+policy:
+  allow_implicit_invocation: true
